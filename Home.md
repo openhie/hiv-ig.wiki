@@ -1,0 +1,35 @@
+# Overview
+
+The ImplementationGuide contains the FHIR artifacts necessary to achieve an interoperable, standardized data layer for the HIV Case reporting and follow-up repository. This includes the common data models, the FHIR profiles and extensions, as well as operations and mappings, and terminology resources.
+
+
+For HIV case reporting
+
+
+![FHIR Resources](http://www.plantuml.com/plantuml/png/vLXjRzis4FwkNy6b7xePC9PrAuOCHLU_D4q0fV4irKMn3GKZdcN24YcGL0Ptwt_VCPHfpnHRB-k03bC2cBhdT2_FtSa7FzE6AjFMLV9GhxbegA8rgRW0isc0DBBQs9jUK2gpaicACo05LqK5xgmDA91M8_cYKRIiAIaLRLQt_DrR9WtHDHWgQ9BiJ1OLrVh9ar7sz2dvFI5ZgHYeYQoa8bEgrdDWAAJ5kbIo5Sm1LroRpLngICW5KDG_L7YmF3t3l-HzwEXgskyegwY15ufkGdUlLzn0LijrtDzPrDzv6lfxS7Fw_UdZqz3J-5Ls-V9vbiNpUhHyTFOO_OIEygiUHu_HpLcFez5ibbvEHldbzSkOhsoz6LSjzFjA-qbyeG14w6rsyIP3RsdCLSfhS8-YimP1MW8vkRXSa0dLGB9MtGAlAYeAE25K4qGii2_7Q9A44FmdBaXoCXXaXWf65UFlW0q6luZ1m1bqvpaqKfd1uCvaPfYxtoNNNKxiR_zuIouP2CENlA26Ix6FJA6MTmtF2qt8FfA3DcXAjvNH-_BHVB5_Ev53BfPGMCFwhvQfMNd1SEYFFxMWhRQWN04wQF11E5H4Mks7fnQ989xUZWwRQO7r9AIZ99MYt0rcTtbkPvWyY2rzUBVhGBoYRA7C4nEXmGjdwAhZ_j2cqAsoPJzqDkRAhCWReEeGUMvMWXVSR0w1bxGEpBm0mI0mCM9CWTQ7ukkYQ1lN2eS9oAQj0YGivqvC3OJI2MrzIOFwswkhXPUz3yj5vboljvK-fuMHIcyBRQ5OzMn493DK6M11xL31sNK6BHWFSY85uvwBM9Wp1QN0ocwsmLd11uDpymai8B-YHHoTGiLlGMt8iKL8PT5RoUlM5B86tLCsoK8xhaDH77SRzA8sRdH6PQ_2Q-3bolIQ1FigqNsGdVuCxRQQnE0ffwMGccl7Sw_UQ9wJkos2CDJvv-L7lrsJUlU-JL4GxOHSKQ5hhhNbQIxRBjwmM-JIHhBagdQS1beToaL9KdeJm5a31Qz1aBvwLvLxSuU4XIgkFJyuCTSt6jGj_IXfSoW09wOZpdtLT9mX5ANCxd5VBbBoDPdJXhEluenPYo7gliq2gRLbdt38qTo6x1xFx_4CeyOY3QCxYlWPDMIexApzlEACWVXrwDv-Fv2JayIU0jY-l1niJm6C7Tt1zXGQXyAXOSsdgYsxScCPk3PK5E071KLXrUCb_PowkoTNCfb-j-tjCIob0llQwPAre1EYx3v91rtvusS-ym4dqrPXx0USEE7_YvC5LxGYgQGiJiqYzSpy1qSaL7kVz8vCtjw0AjfAQguxCcOARa5OMnqL-Im_PklhnIQoRYf0D2GeLq1DZPv8y_4C9rG14X6lQoGPlnniSnb7KmctcFllAB5mVCu-d4z1xR_Ex6Y-SF7lcUuoG2YMmGNNHghDyObvJ3QDwvZ-rJg-WAJd-QlUbMy9IW6pIpWXnwxoiSNW6sr8oeLF8jHu9DX7DBvLSOrxTl_5UD4LnHwFQ_DevtWWNhRZXprUl7k_mYycFbay7ZlJyKdvjF7YjGlS_s94Xap-9ePeMPIuhf4FNIV9G_jnhchThNl3fpjB_kcjtfKKPbLj7DhpG3AZdNk_DThNUhSruYdOAVDnaezxf3cAGsriE6SB3o4uwK3dwI2CqNoBuYburgwe3hQd0DvVwfpQlYHKz_kEL_UIK7r_1_XRCIHOUaAIXtrLyS_jLoT1xO8sTrsKzFwScO1WNYDvXdTjNVq9"FHIR resources")
+
+
+Approach:
+
+
+Iterate the below to achieve prototypes then MVP, parking open issues so that they don't block progress
+
+1. Define data needs (logical models) for Case Report
+1.1. Including constraints like terminologies
+1. Define functional vocabulary artifacts
+1.1. ValueSets, CodeSystems, NamingSystem
+1. Define models (logical models) for Case Record (longitudinal record)
+1. Map Case Report to Questionnaire resource
+1. Map Case Record to resource profiles
+1.1. including necessary extensions
+1.1. including bundling and exchange transaction
+1. Define StructureMap (or other mappings, per SDC 
+1.1. https://build.fhir.org/ig/HL7/sdc/extraction.html#structuremap-based-extraction
+1.1. https://build.fhir.org/ig/HL7/sdc/extraction.html#definition-based-extraction
+
+
+1. Define dynamic system behaviour and constraints
+1. Identify needs, update model and tech specs as needed 
+1.1. record deduplication
+
+
