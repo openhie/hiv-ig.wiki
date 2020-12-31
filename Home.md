@@ -5,24 +5,23 @@ The ImplementationGuide contains the FHIR artifacts necessary to achieve an inte
 Approach:
 
 Iterate the below to achieve prototypes then MVP, parking open issues so that they don't block progress
+* Define data needs (logical models) for Case Report  
+** Including constraints like terminologies	
+* Define functional vocabulary artifacts  
+** ValueSets, CodeSystems, NamingSystem	
+* Define models (logical models) for Case Record (longitudinal record)
+* Map Case Report to Questionnaire resource
+* Map Case Record to resource profiles  
+** including necessary extensions  
+** including bundling and exchange transaction  
+* Define StructureMap (or other mappings, per SDC   
+** https://build.fhir.org/ig/HL7/sdc/extraction.html#structuremap-based-extraction  
+** https://build.fhir.org/ig/HL7/sdc/extraction.html#definition-based-extraction  
 
-1. Define data needs (logical models) for Case Report  
- 1.1. Including constraints like terminologies  
-1. Define functional vocabulary artifacts  
- 1.1. ValueSets, CodeSystems, NamingSystem  
-1. Define models (logical models) for Case Record (longitudinal record)
-1. Map Case Report to Questionnaire resource
-1. Map Case Record to resource profiles  
- 1. including necessary extensions  
- 1. including bundling and exchange transaction  
-1. Define StructureMap (or other mappings, per SDC   
- 1. https://build.fhir.org/ig/HL7/sdc/extraction.html#structuremap-based-extraction  
- 1. https://build.fhir.org/ig/HL7/sdc/extraction.html#definition-based-extraction  
 
-
-1. Define dynamic system behaviour and constraints  
-1. Identify needs, update model and tech specs as needed   
- 1. record deduplication  
+* Define dynamic system behaviour and constraints  
+* Identify needs, update model and tech specs as needed   
+** record deduplication  
 
 
 ![IG Templates](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/openhie/hiv-ig/master/input/images-source/diagram2.plantuml)
