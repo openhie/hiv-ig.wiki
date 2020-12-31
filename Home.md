@@ -9,7 +9,7 @@ Iterate the below to achieve prototypes then MVP, parking open issues so that th
 1. Define data needs (logical models) for Case Report  
  1.1. Including constraints like terminologies  
 1. Define functional vocabulary artifacts  
- 1. ValueSets, CodeSystems, NamingSystem  
+ 1.1. ValueSets, CodeSystems, NamingSystem  
 1. Define models (logical models) for Case Record (longitudinal record)
 1. Map Case Report to Questionnaire resource
 1. Map Case Record to resource profiles  
