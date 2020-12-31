@@ -2,9 +2,7 @@
 
 The ImplementationGuide contains the FHIR artifacts necessary to achieve an interoperable, standardized data layer for the HIV Case reporting and follow-up repository. This includes the common data models, the FHIR profiles and extensions, as well as operations and mappings, and terminology resources.
 
-
 Approach:
-
 
 Iterate the below to achieve prototypes then MVP, parking open issues so that they don't block progress
 
